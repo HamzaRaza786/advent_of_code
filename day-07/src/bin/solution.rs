@@ -66,7 +66,7 @@ impl Runner for GridRepresentation {
                 card: cards,
                 bid: line_split[1].parse().unwrap(),
                 score: 0,
-            })
+            });
         }
         for card in &mut self.hands {
             let uniq_card = card
